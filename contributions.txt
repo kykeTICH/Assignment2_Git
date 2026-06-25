@@ -1,0 +1,4 @@
+git init: initializes a repo
+git add: stages files
+git commit: saves a snapshot
+git push: uploads to git
